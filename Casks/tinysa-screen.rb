@@ -1,6 +1,6 @@
 cask "tinysa-screen" do
-  version "1.4.0"
-  sha256 "b5757065e38f10a3e303c0d50b3749a7457aecbe5694d93292606bbccf6c1b25"
+  version "1.5.0"
+  sha256 "07a0cbef422ea3b979ada166a45b2ec5b0e7d591e21225cad13e1d51afc01c38"
 
   url "https://github.com/tolgabalci/tinysa-screen/releases/download/v#{version}/tinySA-Screen-#{version}.zip"
   name "tinySA Screen"
