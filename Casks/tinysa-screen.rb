@@ -1,7 +1,7 @@
 cask "tinysa-screen" do
   # scripts/release.sh puts this cask in the tap (tolgabalci/homebrew-tap) at each release, with its version and sha256.
-  version "1.9.0"
-  sha256 "2b95a3f026748d11f8d99773a2b6949665d7a100a7e6dc6b2c7f085c27a47a6a"
+  version "1.9.1"
+  sha256 "f721a7104e2e8d0579d548c7d7590fc6d88869f0b1859f562c168620f5b19ddd"
 
   url "https://github.com/tolgabalci/tinysa-screen/releases/download/v#{version}/tinySA-Screen-#{version}.zip"
   name "tinySA Screen+"
